@@ -117,6 +117,9 @@ export default function ChatPage() {
             Content Gaps
           </Link>
           <ThemeToggle />
+          <p className="text-xs text-slate-500 dark:text-slate-400 px-3 pt-1 text-center">
+            By <a href="https://sulagnasasmal.com/" className="underline hover:text-slate-900 dark:hover:text-white">Sulagna Sasmal</a>
+          </p>
         </div>
       </div>
 
