@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, useRef, useEffect } from "react";
 import { ChatMessage } from "@/components/ChatMessage";
 import { SourceCard } from "@/components/SourceCard";
@@ -112,9 +113,9 @@ export default function ChatPage() {
           <button onClick={clearChat} className="w-full px-3 py-2 text-sm text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-lg transition-colors">
             Clear conversation
           </button>
-          <a href="/gaps" className="block w-full px-3 py-2 text-sm text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-lg transition-colors text-center">
+          <Link href="/gaps" className="block w-full px-3 py-2 text-sm text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-lg transition-colors text-center">
             Content Gaps
-          </a>
+          </Link>
           <ThemeToggle />
         </div>
       </div>
